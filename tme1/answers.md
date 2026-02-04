@@ -1,6 +1,6 @@
 # Question 1
 
-Complexité de "repeat" la version fournie qui utilise String ?
+Complexité de "repeat" la version fournie qui utilise String
 
 # Question 2
 
